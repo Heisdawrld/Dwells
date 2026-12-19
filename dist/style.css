@@ -56,5 +56,4 @@ dialog[open]{animation-duration:.38s;animation-timing-function:cubic-bezier(.22,
 .lightbox-controls button{border:0;background:none;text-decoration:underline;font-size:14px;min-height:36px;color:#f1eada;cursor:pointer}
 .lightbox-caption{color:#d8d2c2;font-size:13px;text-align:center;margin-top:6px}
 @media(max-width:650px){#lightbox-media>img{max-height:68svh}#lightbox-dialog .lightbox-body{padding:12px 10px 10px}}
-#pay-status{font-size:14px;margin:10px 0 0}
-#pay-status:empty{display:none}
+
