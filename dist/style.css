@@ -46,3 +46,13 @@ nav a:not(.button):hover::after{transform:scaleX(1);transform-origin:left}
 #gallery-image{will-change:transform,opacity}
 dialog[open]{animation-duration:.38s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
 @media(prefers-reduced-motion:reduce){.card,.image-wrap img{transition:none!important}nav a:not(.button)::after{display:none}}
+/* Full-size photo lightbox */
+#gallery-image{cursor:zoom-in}
+#gallery-image:focus-visible{outline:2px solid var(--rust);outline-offset:-2px}
+#lightbox-dialog{width:min(96vw,1100px);background:#141a12}
+#lightbox-dialog .lightbox-body{padding:18px 18px 14px}
+#lightbox-media>img{max-height:74svh}
+.lightbox-controls{display:flex;align-items:center;justify-content:space-between;padding:12px 4px 4px;font-size:13px;color:#f1eada}
+.lightbox-controls button{border:0;background:none;text-decoration:underline;font-size:14px;min-height:36px;color:#f1eada;cursor:pointer}
+.lightbox-caption{color:#d8d2c2;font-size:13px;text-align:center;margin-top:6px}
+@media(max-width:650px){#lightbox-media>img{max-height:68svh}#lightbox-dialog .lightbox-body{padding:12px 10px 10px}}

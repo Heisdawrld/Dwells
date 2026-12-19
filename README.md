@@ -9,7 +9,7 @@ Import this repository and deploy `main`. Leave base directory and build command
 - Spacious editorial homepage, four-residence collection, concierge copy, FAQs and contact.
 - Client-supplied names: Olive Suites, Lychee Residence, Kiwi Residence and Cherry Suites; the latest client copy identifies a Yaba collection.
 - Olive Suites is the only residence accepting enquiries. Lychee Residence, Kiwi Residence and Cherry Suites display “Currently not available”; their details direct visitors to Olive Suites. Direct enquiry hashes and stale drafts cannot select unavailable properties.
-- Residence galleries remain viewable. Olive Suites enquiries carry its name into WhatsApp.
+- Residence galleries remain viewable, and gallery photos can be opened full-size (tap/click or keyboard) with prev/next browsing. Olive Suites enquiries carry its name into WhatsApp.
 - Date and guest validation, night count, editable review and a prefilled WhatsApp message to +2349160308560. Visitors send the message themselves. No message is sent by the website automatically.
 - Enquiry drafts persist in sessionStorage in the browser tab, with a memory-only fallback when storage is unavailable. Clear draft removes saved details.
 - Responsive mobile menu, native accessible dialogs, keyboard focus handling, reduced motion, and hash navigation.
