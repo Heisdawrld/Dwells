@@ -5,7 +5,7 @@
   for = "/*"
   [headers.values]
     X-Content-Type-Options = "nosniff"
-    Content-Security-Policy = "script-src 'self'; object-src 'none'; base-uri 'self'"
+    Content-Security-Policy = "script-src 'self' https://checkout.flutterwave.com; frame-src https://checkout.flutterwave.com; object-src 'none'; base-uri 'self'"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
 [[headers]]
